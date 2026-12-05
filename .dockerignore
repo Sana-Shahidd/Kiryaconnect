@@ -1,0 +1,9 @@
+.git
+.env
+.claude
+out/
+__pycache__/
+data/*.local.json
+web/node_modules
+web/dist
+*.tsbuildinfo

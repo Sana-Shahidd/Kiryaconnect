@@ -1,0 +1,11 @@
+.env
+.claude/
+out/
+__pycache__/
+*.txt
+!samples/*.txt
+node_modules/
+web/dist/
+*.tsbuildinfo
+!requirements*.txt
+data/*.local.json

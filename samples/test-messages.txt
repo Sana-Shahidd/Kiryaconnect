@@ -1,0 +1,7 @@
+# One message per line:  phone: message.  Lines starting with # are ignored.
++92-300-5550192: 2 kg chawal, dedh dozen anday, aur wohi doodh jo pichli baar liya tha
++92-311-7770001: 500 kg cheeni bhej dein
++92-311-7770002: 3 kg cheeni aur 1 dozen anday
++92-311-7770002: 3 kg cheeni aur 1 dozen anday
++92-333-9990003: Mujhe 60 kg chawal aur 20 kg cheeni udhaar pe chahiye, 18000 ka order hai
++92-345-1112223: Kal wale anday kharab niklay thay
